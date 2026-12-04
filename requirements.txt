@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psycopg[binary]
+pyjwt
+pwdlib[argon2]
+python-multipart
+pytest
+pytest-cov
+httpx
+ruff
+opentelemetry-api==1.44.0
